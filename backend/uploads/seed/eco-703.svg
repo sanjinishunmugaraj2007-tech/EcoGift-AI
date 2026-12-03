@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="glow-ECO-703" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F2EFE6" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#glow-ECO-703)"/>
+  <circle cx="200" cy="205" r="128" fill="#52796F" opacity="0.14"/>
+  
+        <rect x="122" y="158" width="156" height="132" rx="12" fill="#1B4332"/>
+        <rect x="114" y="132" width="172" height="34" rx="8" fill="#52796F"/>
+        <rect x="188" y="132" width="24" height="158" fill="#C59B27"/>
+        <path d="M200 132 C180 105 152 114 168 132 Z" fill="#C59B27"/>
+        <path d="M200 132 C220 105 248 114 232 132 Z" fill="#C59B27"/>
+      
+  <rect x="28" y="28" width="86" height="26" rx="13" fill="#FAF8F5" stroke="#52796F" stroke-width="1.2"/>
+  <text x="71" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1B4332" text-anchor="middle">ECO-703</text>
+  <text x="200" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#1B4332" text-anchor="middle">Festive Artisanal Wellness H</text>
+</svg>

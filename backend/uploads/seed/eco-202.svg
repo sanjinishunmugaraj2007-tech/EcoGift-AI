@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="glow-ECO-202" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F4F1EA" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#glow-ECO-202)"/>
+  <circle cx="200" cy="205" r="128" fill="#A3B18A" opacity="0.14"/>
+  
+        <rect x="135" y="100" width="130" height="195" rx="12" fill="#2D6A4F"/>
+        <rect x="148" y="100" width="10" height="195" fill="#B68D40"/>
+        <rect x="172" y="135" width="74" height="44" rx="6" fill="#FAF8F5" opacity="0.92"/>
+        <line x1="184" y1="152" x2="234" y2="152" stroke="#2D6A4F" stroke-width="3" stroke-linecap="round"/>
+        <line x1="184" y1="164" x2="220" y2="164" stroke="#A3B18A" stroke-width="3" stroke-linecap="round"/>
+        <rect x="276" y="125" width="12" height="150" rx="6" fill="#B68D40"/>
+        <polygon points="276,275 288,275 282,292" fill="#2D6A4F"/>
+      
+  <rect x="28" y="28" width="86" height="26" rx="13" fill="#FAF8F5" stroke="#A3B18A" stroke-width="1.2"/>
+  <text x="71" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#2D6A4F" text-anchor="middle">ECO-202</text>
+  <text x="200" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#2D6A4F" text-anchor="middle">Plantable Seed Paper Noteboo</text>
+</svg>

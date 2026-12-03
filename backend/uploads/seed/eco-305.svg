@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="glow-ECO-305" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#EFF4EE" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#glow-ECO-305)"/>
+  <circle cx="200" cy="205" r="128" fill="#84A98C" opacity="0.14"/>
+  
+        <path d="M165 140 C165 92 235 92 235 140" fill="none" stroke="#C59B27" stroke-width="10" stroke-linecap="round"/>
+        <path d="M128 140 L272 140 L284 295 C284 303 278 310 270 310 L130 310 C122 310 116 303 116 295 Z" fill="#1B4332"/>
+        <circle cx="200" cy="222" r="36" fill="#84A98C" opacity="0.32"/>
+        <path d="M200 198 C218 210 218 235 200 248 C182 235 182 210 200 198 Z" fill="#FAF8F5"/>
+      
+  <rect x="28" y="28" width="86" height="26" rx="13" fill="#FAF8F5" stroke="#84A98C" stroke-width="1.2"/>
+  <text x="71" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1B4332" text-anchor="middle">ECO-305</text>
+  <text x="200" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#1B4332" text-anchor="middle">Hemp Canvas Commuter Backpac</text>
+</svg>
